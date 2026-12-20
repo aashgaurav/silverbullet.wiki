@@ -15,6 +15,8 @@ Each account can access only its own tracker records. Administrators can grant o
 
 ## Feature history and decisions
 
+- [Main-branch history](Release-History) lists the repository’s initial commits and every change included in the ten recorded pushes to `main` through `S-20261220`.
+
 ### Training programs and workout logging
 
 - Program and routine screens support editing saved programs, changing routine contents and order, selecting an active program, and starting a workout from a routine. This addresses the reported issue where existing Push/Pull/Legs programs could not be edited or started.
