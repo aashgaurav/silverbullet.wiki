@@ -27,6 +27,8 @@ Reasoning: modality determines which fields are meaningful. Profile defaults red
 
 Key files: `artifacts/fitness-tracker/src/pages/programs.tsx`, `artifacts/fitness-tracker/src/pages/new-workout.tsx`, `artifacts/fitness-tracker/src/pages/workouts.tsx`, `artifacts/fitness-tracker/src/pages/profile.tsx`, `artifacts/fitness-tracker/src/components/exercise-creator.tsx`, `artifacts/fitness-tracker-mobile/app/programs.tsx`, `artifacts/fitness-tracker-mobile/app/workout-new.tsx`, `artifacts/fitness-tracker-mobile/app/(tabs)/profile.tsx`, `artifacts/fitness-tracker-mobile/components/RoutineEditorModal.tsx`, `artifacts/fitness-tracker-mobile/components/CustomExerciseModal.tsx`, `artifacts/fitness-tracker/public/boxing-bell.wav`, and `artifacts/fitness-tracker-mobile/assets/sounds/`.
 
+See the [Workout logging guide](Workout-Logging) for timed static holds, workout milestones, and picker labels.
+
 ### Exercise library and modality
 
 - Custom exercise forms capture equipment, primary and secondary muscles, and fields appropriate to the selected modality. Cardio is explicit and uses duration-based inputs instead of resistance sets and reps.
@@ -89,3 +91,7 @@ Key files: `ROADMAP.md`, `replit.md`, `artifacts/fitness-tracker/index.html`, `a
 - Expo SDK 54's React 19.1.0 pin is retained because Expo's compatibility mapping takes precedence over the installed Clerk peer-range warning; recheck when upgrading either package family.
 
 Key files: `lib/api-spec/openapi.yaml`, `lib/api-client-react/src/generated/`, `lib/api-zod/src/generated/`, `lib/db/src/schema/`, and `replit.md`.
+
+Last updated: S-20261220-2
+
+[Sprint changelog](https://github.com/aashgaurav/silverbullet/blob/main/docs/CHANGELOG.md#s-20261220-2---released-2026-12-20-tag-s-20261220-2)
