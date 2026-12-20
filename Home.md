@@ -15,7 +15,7 @@ Each account can access only its own tracker records. Administrators can grant o
 
 ## Feature history and decisions
 
-- [Main-branch history](Release-History) lists the repository’s initial commits and every change included in the ten recorded pushes to `main` through `S-20261220`.
+- [Main-branch history](Release-History) lists the repository’s initial commits and every change included in the eleven recorded pushes to `main` through `S-20261220-2`.
 
 ### Training programs and workout logging
 
