@@ -6,8 +6,10 @@ SilverBullet is a private fitness tracker for workouts, training programs, nutri
 
 - Workout logging, editable programs and routines, per-profile defaults, and a timed rest flow.
 - Custom exercises with modality-aware inputs, including cardio duration.
-- Body measurements, body-composition calculations, sex-specific progress maps, and private progress photos.
+- Body measurements, body-composition calculations, progress history, and private progress photos.
 - Nutrition logs, user profiles, account authentication, and administrator access management.
+
+See [Profile and body progress](Profile-and-Body-Progress) for account settings, independent unit preferences, password management, exercise progress, and measurement history.
 
 ## Privacy
 
@@ -15,7 +17,7 @@ Each account can access only its own tracker records. Administrators can grant o
 
 ## Feature history and decisions
 
-- [Main-branch history](Release-History) lists the repository’s initial commits and every change included in the ten recorded pushes to `main` through `S-20261220`.
+- [Main-branch history](Release-History) lists the repository’s initial commits and every change included in the twelve recorded pushes to `main` through `S-20261221`.
 
 ### Training programs and workout logging
 
@@ -26,6 +28,8 @@ Each account can access only its own tracker records. Administrators can grant o
 Reasoning: modality determines which fields are meaningful. Profile defaults reduce repeated setup but remain overridable per workout. Automatic dismissal and focus movement keep the next set ready to log.
 
 Key files: `artifacts/fitness-tracker/src/pages/programs.tsx`, `artifacts/fitness-tracker/src/pages/new-workout.tsx`, `artifacts/fitness-tracker/src/pages/workouts.tsx`, `artifacts/fitness-tracker/src/pages/profile.tsx`, `artifacts/fitness-tracker/src/components/exercise-creator.tsx`, `artifacts/fitness-tracker-mobile/app/programs.tsx`, `artifacts/fitness-tracker-mobile/app/workout-new.tsx`, `artifacts/fitness-tracker-mobile/app/(tabs)/profile.tsx`, `artifacts/fitness-tracker-mobile/components/RoutineEditorModal.tsx`, `artifacts/fitness-tracker-mobile/components/CustomExerciseModal.tsx`, `artifacts/fitness-tracker/public/boxing-bell.wav`, and `artifacts/fitness-tracker-mobile/assets/sounds/`.
+
+See the [Workout logging guide](Workout-Logging) for timed static holds, workout milestones, and picker labels.
 
 ### Exercise library and modality
 
@@ -38,22 +42,26 @@ Key files: `artifacts/fitness-tracker/src/components/exercise-creator.tsx`, `art
 
 ### Profile and rest-timer defaults
 
-- Profile settings provide default rest duration, set count, and rep count, which load into new workouts. Workout-level controls allow sets to be added, removed, or moved, and rest to change in 15-second increments.
+- Profile settings provide default rest duration, set count, and rep count, which load into new workouts. The web Profile also provides a strength-progress chart, password management through Clerk, and independent unit controls. Weight, distance, and body-measurement preferences are shared with the mobile app; only the web Profile uses the dropdown layout.
+- Users can choose kg or lb, km or mi, and cm or in independently. Saved values remain canonical, and height follows the body-measurement preference.
 - The timer starts when a set is marked done, auto-dismisses, advances input focus, plays three progressive alerts in the final five seconds, and plays the completion bell.
 
-Reasoning: defaults speed up workout entry without locking users into a template. Automatic dismissal and focus movement keep the next exercise available.
+Reasoning: separate preferences let users choose familiar units per category without changing historical values. See [Profile and body progress](Profile-and-Body-Progress) for current settings and history behavior.
 
 Key files: `artifacts/fitness-tracker/src/pages/profile.tsx`, `artifacts/fitness-tracker/src/pages/new-workout.tsx`, `artifacts/fitness-tracker-mobile/app/(tabs)/profile.tsx`, `artifacts/fitness-tracker-mobile/app/workout-new.tsx`, `artifacts/fitness-tracker/public/boxing-bell.wav`, and `artifacts/fitness-tracker-mobile/assets/sounds/rest-ding-1.wav`, `rest-ding-2.wav`, and `rest-ding-3.wav`.
 
 ### Body measurements and composition
 
-- Body measurements are stored over time for major muscle groups and body areas, with a body-part selector for historical trends. The graph supports an entire-body comparison with muscle-map highlighting where measurements improved. Male and female profiles use the corresponding body map.
-- The calculator uses latest available profile/body inputs, BMI, and the Navy tape estimate. The user selected the Navy method; measurements are normalized for the equation's centimeter inputs.
-- Age is derived from date of birth. Birthday-based coaching notifications are a future roadmap idea and are not currently sent.
+- Body measurements are stored over time for supported body areas, with a body-part selector for historical trends. The graph supports an entire-body comparison with muscle-map highlighting where measurements improved. Male and female profiles use the corresponding body map.
+- The web Logbook previews five recent measurements. When older entries exist, “View More” opens paginated history with 10 entries by default and 25- or 50-entry options; edit and delete actions remain available.
+- The calculator uses available profile/body inputs, BMI, and the Navy tape estimate. It converts measurements to centimeters for the equation; weight and body-measurement preferences are independent.
+- Age is derived from date of birth. Without a date of birth, the profile shows a neutral prompt. Birthday-based coaching notifications are a future roadmap idea and are not currently sent.
 
-Reasoning: historical measurements show change rather than only a current value; sex-specific visualization makes the map appropriate to the profile. DOB provides reliable age and future birthday timing. The user selected the Navy estimate.
+Reasoning: historical measurements show change rather than only a current value; bounded previews keep the page concise while pagination exposes older records.
 
 Key files: `artifacts/fitness-tracker/src/pages/body.tsx`, `artifacts/fitness-tracker/src/pages/profile.tsx`, `artifacts/fitness-tracker/src/pages/body-heatmap-preview.tsx`, `artifacts/fitness-tracker-mobile/app/(tabs)/body.tsx`, `artifacts/fitness-tracker-mobile/app/(tabs)/profile.tsx`, `lib/body-composition/src/index.ts`, `artifacts/api-server/src/routes/body-metrics.ts`, `artifacts/api-server/src/routes/profile.ts`, `lib/db/src/schema/body-metrics.ts`, `lib/db/src/schema/profile.ts`, and `.agents/memory/navy-body-fat-units.md`.
+
+See [Profile and body progress](Profile-and-Body-Progress) for unit selection, the Profile password flow, strength history, and Body Logbook details.
 
 ### Private progress photos
 
@@ -89,3 +97,7 @@ Key files: `ROADMAP.md`, `replit.md`, `artifacts/fitness-tracker/index.html`, `a
 - Expo SDK 54's React 19.1.0 pin is retained because Expo's compatibility mapping takes precedence over the installed Clerk peer-range warning; recheck when upgrading either package family.
 
 Key files: `lib/api-spec/openapi.yaml`, `lib/api-client-react/src/generated/`, `lib/api-zod/src/generated/`, `lib/db/src/schema/`, and `replit.md`.
+
+Last updated: S-20261221
+
+[Sprint changelog](https://github.com/aashgaurav/silverbullet/blob/main/docs/CHANGELOG.md#s-20261221---released-2026-12-21-tag-s-20261221)

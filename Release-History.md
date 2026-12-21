@@ -1,12 +1,12 @@
 # Main-branch history
 
-This page records the project’s main-branch history from the repository’s creation through `S-20261220`.
+This page records the project’s main-branch history from the repository’s creation through `S-20261221`.
 
 ## Scope and evidence
 
 - GitHub reports the repository was created on 2026-05-29. Its initial commit and first source upload are listed below.
-- The fetched `main` branch contains 69 commits through `9ef88c5`.
-- This Replit workspace’s `origin/main` reflog records ten subsequent updates made by push, grouped below with their commit ranges. The GitHub events feed currently exposes only four of those push events, so the reflog supplies the push boundaries and the commit graph supplies the complete changes in each range.
+- The fetched `main` branch contains 117 commits through `f1da925`.
+- This Replit workspace’s `origin/main` reflog records twelve subsequent updates made by push, grouped below with their commit ranges. The GitHub events feed exposes only a subset of those push events, so the reflog supplies the push boundaries and the commit graph supplies the complete changes in each range.
 - The first recorded local remote update is a fetch at `85ae1ad`; the timestamp of the initial push is not preserved. The list therefore documents all commits reachable from the audited `main` head, but cannot prove push events performed from other clones that are absent from these records.
 - Push timestamps below are UTC. Commit author dates may be earlier than the push when older work was pushed later.
 
@@ -132,9 +132,69 @@ Main advanced from `5ea8eea` to `9ef88c5` and received `S-20261220`. This batch 
 - [cadbe71](https://github.com/aashgaurav/silverbullet/commit/cadbe71) — [DOCS] S-20261220 final
 - [9ef88c5](https://github.com/aashgaurav/silverbullet/commit/9ef88c5) — Release S-20261220: T53, T65, T66, T72 mobile readability, project task 72 Replace Set Reorder Arrows
 
+## Recorded push 11 — 2026-12-20 17:47 UTC
+
+Main advanced from `9ef88c5` to `6360e52` and received `S-20261220-2`. This batch added timed static-hold logging and timer flows, workout milestone and personal-record feedback, clearer exercise-picker labels, and an updated archived dependency snapshot.
+
+- [153f2fd](https://github.com/aashgaurav/silverbullet/commit/153f2fd) — [DOCS] Mark S-20261220-2 released
+- [3691259](https://github.com/aashgaurav/silverbullet/commit/3691259) — [DOCS] Backfill main push history
+- [2fa3567](https://github.com/aashgaurav/silverbullet/commit/2fa3567) — [DOCS] Refine Wiki history audit
+- [f30ced3](https://github.com/aashgaurav/silverbullet/commit/f30ced3) — [DOCS] Match live Wiki history links
+- [fb90727](https://github.com/aashgaurav/silverbullet/commit/fb90727) — Patch archived npm dependency snapshot
+- [ea494a0](https://github.com/aashgaurav/silverbullet/commit/ea494a0) — Celebrate workout milestones and personal records
+- [1f73cc3](https://github.com/aashgaurav/silverbullet/commit/1f73cc3) — Expand static hold categories and preserve historical set modalities
+- [38a41af](https://github.com/aashgaurav/silverbullet/commit/38a41af) — Audit static holds and format exercise picker labels
+- [836066e](https://github.com/aashgaurav/silverbullet/commit/836066e) — Repair existing shared static-hold records
+- [c75dddc](https://github.com/aashgaurav/silverbullet/commit/c75dddc) — [T85] Classify Deep Squat Hold and repair shared records
+- [7d7f40f](https://github.com/aashgaurav/silverbullet/commit/7d7f40f) — [DOCS] S-20261220-2 draft
+- [c4b6ab0](https://github.com/aashgaurav/silverbullet/commit/c4b6ab0) — [DOCS] Record pending alert verification in S-20261220-2
+- [0f650d2](https://github.com/aashgaurav/silverbullet/commit/0f650d2) — [DOCS] Record S-20261220-2 user test results
+- [d44d881](https://github.com/aashgaurav/silverbullet/commit/d44d881) — [DOCS] Record Task 71 verification
+- [d24a51c](https://github.com/aashgaurav/silverbullet/commit/d24a51c) — [DOCS] Record archived dependency audit result
+- [ee50521](https://github.com/aashgaurav/silverbullet/commit/ee50521) — [T73] Upgrade archived minimatch to 11.0.19
+- [d31fc46](https://github.com/aashgaurav/silverbullet/commit/d31fc46) — [DOCS] Verify archived dependency snapshot
+- [fb4fbca](https://github.com/aashgaurav/silverbullet/commit/fb4fbca) — [DOCS] Mark S-20261220-2 awaiting sign-off
+- [8c75d68](https://github.com/aashgaurav/silverbullet/commit/8c75d68) — [DOCS] S-20261220-2 final
+- [a53e576](https://github.com/aashgaurav/silverbullet/commit/a53e576) — [DOCS] S-20261220-2 release status
+- [6360e52](https://github.com/aashgaurav/silverbullet/commit/6360e52) — Release S-20261220-2: T64, T71, T73, T81, T85
+
+## Recorded push 12 — 2026-12-21
+
+Main advanced from `6360e52` to `f1da925` and received `S-20261221`. This batch added independent unit preferences, Profile password management and exercise progress, paginated recent history, and body-measurement and modality updates.
+
+- [3d21cc5](https://github.com/aashgaurav/silverbullet/commit/3d21cc5) — [DOCS] Mark S-20261220-2 released
+- [acd6f99](https://github.com/aashgaurav/silverbullet/commit/acd6f99) — [DOCS] Record S-20261220-2 main push history
+- [d091a6a](https://github.com/aashgaurav/silverbullet/commit/d091a6a) — Remove obsolete body measurements and exercise modalities
+- [b2e7e8f](https://github.com/aashgaurav/silverbullet/commit/b2e7e8f) — Test profile age prompts on web and mobile
+- [154723c](https://github.com/aashgaurav/silverbullet/commit/154723c) — Add account-scoped strength progress chart to Profile
+- [1cf4ba8](https://github.com/aashgaurav/silverbullet/commit/1cf4ba8) — Add Clerk-backed password management to Profile
+- [0ba2016](https://github.com/aashgaurav/silverbullet/commit/0ba2016) — Add independent weight, distance, and body-measurement preferences
+- [255d056](https://github.com/aashgaurav/silverbullet/commit/255d056) — Refactor profile page and implement password update functionality
+- [d080ec1](https://github.com/aashgaurav/silverbullet/commit/d080ec1) — Preserve gym plate accuracy across kg and lb
+- [acaa0e3](https://github.com/aashgaurav/silverbullet/commit/acaa0e3) — Test mixed-unit Navy body-fat calculations and app bindings
+- [4c71784](https://github.com/aashgaurav/silverbullet/commit/4c71784) — Add paginated recent history dialogs to Dashboard and Body
+- [6834adb](https://github.com/aashgaurav/silverbullet/commit/6834adb) — Replace Profile unit buttons with dropdowns
+- [b8b3729](https://github.com/aashgaurav/silverbullet/commit/b8b3729) — Make measurement history easier to access
+- [74d0bcc](https://github.com/aashgaurav/silverbullet/commit/74d0bcc) — [DOCS] Start S-20261221
+- [3402645](https://github.com/aashgaurav/silverbullet/commit/3402645) — [DOCS] S-20261221 draft
+- [5d440eb](https://github.com/aashgaurav/silverbullet/commit/5d440eb) — [DOCS] Record prior documentation carryover
+- [f56e97d](https://github.com/aashgaurav/silverbullet/commit/f56e97d) — [T97] Show recorded metrics in history summaries
+- [c6f50c4](https://github.com/aashgaurav/silverbullet/commit/c6f50c4) — [DOCS] Update S-20261221 draft after T97 fix
+- [cc52cd7](https://github.com/aashgaurav/silverbullet/commit/cc52cd7) — [DOCS] Record S-20261221 test progress
+- [1a7c1a1](https://github.com/aashgaurav/silverbullet/commit/1a7c1a1) — [T95] Clarify Clerk password policy rejections
+- [17b6afb](https://github.com/aashgaurav/silverbullet/commit/17b6afb) — [DOCS] Update S-20261221 after password feedback
+- [5d0ec01](https://github.com/aashgaurav/silverbullet/commit/5d0ec01) — [T95] Show Clerk password policy guidance
+- [9ef7ea2](https://github.com/aashgaurav/silverbullet/commit/9ef7ea2) — [DOCS] Update S-20261221 password retest draft
+- [9774253](https://github.com/aashgaurav/silverbullet/commit/9774253) — [DOCS] Record S-20261221 validation results
+- [0bb8bd7](https://github.com/aashgaurav/silverbullet/commit/0bb8bd7) — [DOCS] S-20261221 final
+- [c35dc72](https://github.com/aashgaurav/silverbullet/commit/c35dc72) — [DOCS] S-20261221 release status
+- [f1da925](https://github.com/aashgaurav/silverbullet/commit/f1da925) — Release S-20261221: T14, T78, T82, T88, T94, T95, T97, T98, T99, T106, T109
+
 ## Related pages
 
 - [Home](Home)
+- [S-20261221 changelog](https://github.com/aashgaurav/silverbullet/blob/main/docs/CHANGELOG.md#s-20261221---released-2026-12-21-tag-s-20261221)
+- [S-20261220-2 changelog](https://github.com/aashgaurav/silverbullet/blob/main/docs/CHANGELOG.md#s-20261220-2---released-2026-12-20-tag-s-20261220-2)
 - [S-20261220 changelog](https://github.com/aashgaurav/silverbullet/blob/main/docs/CHANGELOG.md#s-20261220---released-2026-12-20-tag-s-20261220)
 
-Last updated: S-20261220
+Last updated: S-20261221
