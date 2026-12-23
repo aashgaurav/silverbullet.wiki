@@ -32,6 +32,10 @@ The Body Logbook shows the five newest measurements. If more than five entries e
 
 The body-measurement form and graph use the supported body areas. Retired left/right arm measurement fields are no longer exposed. Body-composition calculations use the selected weight and body-measurement preferences independently; the Navy tape formula normalizes lengths to centimeters.
 
+## Body progress comparison
+
+The entire-body comparison shows anterior and posterior anatomy views. Areas with supported tape measurements are highlighted by relative change between the selected baseline and latest log; other areas provide anatomical context. The map uses the profile's male or female silhouette. These measurements are circumference proxies and do not directly measure muscle mass.
+
 ## Date of birth and displayed age
 
 Profile age is calculated from the date of birth. If no date of birth is available, web and mobile show a neutral prompt to add one rather than an age stored in an older profile field.
@@ -40,6 +44,6 @@ Profile age is calculated from the date of birth. If no date of birth is availab
 
 Users can add progress photos from the Body page with a date/time and optional place and comments. Photos are private to the account owner; administrators cannot list, view, or retrieve progress photos or their metadata.
 
-Last updated: S-20261221
+Last updated: S-20261223
 
-[Sprint changelog](https://github.com/aashgaurav/silverbullet/blob/main/docs/CHANGELOG.md#s-20261221---released-2026-12-21-tag-s-20261221)
+[Sprint changelog](https://github.com/aashgaurav/silverbullet/blob/S-20261223/docs/CHANGELOG.md#s-20261223---draft)

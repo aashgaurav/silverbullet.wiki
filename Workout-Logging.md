@@ -20,6 +20,10 @@ The web Profile includes a chart for performed strength exercises. Each point sh
 
 Picker labels may abbreviate repeated exercise-name terms to fit the available space. Search, accessibility labels, and saved exercise names continue to use the full canonical name.
 
+## Gym-aware exercise search
+
+When a gym is selected in the exercise library or workout logging, exercise search limits results to equipment compatible with that gym. Clear the gym selection to broaden the results. If nothing matches, users can also create a custom exercise.
+
 ## Workout setup formats
 
 Workout setup formats describe how a workout is performed and are separate from an exercise's modality. EMOM, AMRAP, Ladders, and For Time settings and results are retained with workout history and exports.
@@ -28,6 +32,12 @@ Workout setup formats describe how a workout is performed and are separate from 
 
 If the setup changes after work has been logged, previous work stays in its original segment. New work is logged in a separate segment using the new setup.
 
-Last updated: S-20261221
+## Quick workout suggestions
 
-[Sprint changelog](https://github.com/aashgaurav/silverbullet/blob/main/docs/CHANGELOG.md#s-20261221---released-2026-12-21-tag-s-20261221)
+The Workout Log page has a compact Quick workout button below Start Workout and above the active program's routines. Suggestions use logged workout history, estimated muscle recovery, workout style, duration, and selected equipment. Body pump can balance biceps, triceps, chest, shoulders, quads, and abs or focus on one; a focused draft includes at least one compatible focus exercise whenever equipment and time allow, then balances the remaining exercises by recovery and coverage. Strength lets users select one or more muscle groups, with all selected by default. Full body and Energy build broad sessions automatically. Cardio has no muscle selector and prefers compatible cardio machines when the selected setup includes machines. Coverage can be limited by duration, equipment, or exercise metadata, and the draft names any omitted selected muscles or unavailable focus. Suggestions remain editable and are not saved until opened and saved in the workout logger. Recovery windows are planning estimates, not a readiness test.
+
+The recovery view uses an interactive SVG atlas with front and back muscle regions colored by recent logged exposure. Select a region to set a temporary manual fatigue estimate for off-app activity; it affects the recommendation but is not saved as workout history and clears when the planner closes. If the map cannot load, the recovery status list remains available.
+
+Last updated: S-20261223
+
+[Sprint changelog](https://github.com/aashgaurav/silverbullet/blob/S-20261223/docs/CHANGELOG.md#s-20261223---draft)

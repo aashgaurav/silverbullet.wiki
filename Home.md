@@ -22,6 +22,8 @@ Each account can access only its own tracker records. Administrators can grant o
 ### Training programs and workout logging
 
 - Program and routine screens support editing saved programs, changing routine contents and order, selecting an active program, and starting a workout from a routine. This addresses the reported issue where existing Push/Pull/Legs programs could not be edited or started.
+- The Workout Log page can draft an editable quick workout from recent history, exercise availability, and estimated recovery; muscle controls vary by workout style, and cardio suggestions reflect the selected equipment. See the [Workout logging guide](Workout-Logging).
+- The goal-based planner builds routines from compatible exercises and available session time. It shows a seven-position Workout Day/Rest Day schedule, supports up to six workouts weekly, and offers Standard routines or High variety lists that rotate in two-week blocks. Saved High variety routines appear in week and session order; see the [Training programs guide](Training-Programs).
 - Workout forms use modality-aware fields: resistance training uses sets, reps, and load; cardio uses duration and relevant distance data. Custom exercises can be created directly from routine or custom-workout flows when search has no match.
 - Profile defaults initialize new workouts, while each workout can add, remove, or reorder sets and adjust rest duration in 15-second steps. Marking a set done starts the rest timer. It auto-dismisses, advances focus, plays three rising dings during the final five seconds, then plays a boxing bell at completion.
 
@@ -52,7 +54,7 @@ Key files: `artifacts/fitness-tracker/src/pages/profile.tsx`, `artifacts/fitness
 
 ### Body measurements and composition
 
-- Body measurements are stored over time for supported body areas, with a body-part selector for historical trends. The graph supports an entire-body comparison with muscle-map highlighting where measurements improved. Male and female profiles use the corresponding body map.
+- Body measurements are stored over time for supported body areas, with a body-part selector for historical trends. The entire-body comparison uses front and back atlas views to highlight relative circumference changes. Male and female profiles use the corresponding anatomy; highlights are circumference proxies, not direct measures of muscle mass.
 - The web Logbook previews five recent measurements. When older entries exist, “View More” opens paginated history with 10 entries by default and 25- or 50-entry options; edit and delete actions remain available.
 - The calculator uses available profile/body inputs, BMI, and the Navy tape estimate. It converts measurements to centimeters for the equation; weight and body-measurement preferences are independent.
 - Age is derived from date of birth. Without a date of birth, the profile shows a neutral prompt. Birthday-based coaching notifications are a future roadmap idea and are not currently sent.
@@ -98,6 +100,6 @@ Key files: `ROADMAP.md`, `replit.md`, `artifacts/fitness-tracker/index.html`, `a
 
 Key files: `lib/api-spec/openapi.yaml`, `lib/api-client-react/src/generated/`, `lib/api-zod/src/generated/`, `lib/db/src/schema/`, and `replit.md`.
 
-Last updated: S-20261221
+Last updated: S-20261223
 
-[Sprint changelog](https://github.com/aashgaurav/silverbullet/blob/main/docs/CHANGELOG.md#s-20261221---released-2026-12-21-tag-s-20261221)
+[Sprint changelog](https://github.com/aashgaurav/silverbullet/blob/S-20261223/docs/CHANGELOG.md#s-20261223---draft)
